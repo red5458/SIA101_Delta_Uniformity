@@ -91,7 +91,7 @@ CREATE TABLE IF NOT EXISTS listings (
   seller_id    uuid NOT NULL REFERENCES users(user_id) ON DELETE CASCADE,
   category_id  uuid NOT NULL REFERENCES categories(category_id),
   title        text NOT NULL,
-  item_type    text NOT NULL CHECK (item_type IN ('Uniform', 'Equipment')),
+  item_type    text NOT NULL CHECK (item_type IN ('Uniform', 'Academic Supplies')),
   description  text NOT NULL,
   price        numeric(12, 2) NOT NULL CHECK (price >= 0),
   condition    text NOT NULL CHECK (condition IN ('Like New', 'Good', 'Fair')),

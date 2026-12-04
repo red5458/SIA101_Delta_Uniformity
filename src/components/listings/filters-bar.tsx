@@ -217,7 +217,7 @@ export function FiltersBar({ categories, departments, current }: Props) {
         <label>
           <span className="sr-only">Item type</span>
           <select form="browse-listing-filters" name="item_type" defaultValue={current.item_type ?? ""} className="input">
-            <option value="">Uniforms & equipment</option>
+            <option value="">Uniforms & academic supplies</option>
             {ITEM_TYPES.map((type) => (
               <option key={type} value={type}>
                 {type}

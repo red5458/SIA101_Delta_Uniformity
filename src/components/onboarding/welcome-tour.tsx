@@ -29,7 +29,7 @@ const STEPS: TourStep[] = [
     icon: Sparkles,
     eyebrow: "Quick tour",
     title: "Welcome to Uniformity",
-    body: "This is the BU Polangui marketplace for pre-loved uniforms, department shirts, and course equipment. Here is a 30-second walkthrough of how it works.",
+    body: "This is the BU Polangui marketplace for pre-loved uniforms, department shirts, and academic supplies. Here is a 30-second walkthrough of how it works.",
     tip: "Everything is arranged face to face on campus. No cart, no checkout, no shipping.",
   },
   {

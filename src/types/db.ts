@@ -12,7 +12,7 @@ export type ListingCondition = "Like New" | "Good" | "Fair";
 
 export type ListingSize = "S" | "M" | "L" | "XL" | "N/A";
 
-export type ItemType = "Uniform" | "Equipment";
+export type ItemType = "Uniform" | "Academic Supplies";
 
 export type ListingStatus = "Active" | "Sold";
 

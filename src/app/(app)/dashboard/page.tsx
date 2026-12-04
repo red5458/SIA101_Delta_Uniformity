@@ -65,7 +65,7 @@ export default async function DashboardPage() {
             You have not posted anything yet
           </h2>
           <p className="mt-1 max-w-sm text-sm text-muted">
-            List a uniform, department shirt, or course equipment you no longer need.
+            List uniforms, department shirts, or academic supplies you no longer need.
             Add photos and set a fair price.
           </p>
           <Link href="/sell/new" className="btn-primary mt-4">

@@ -5,7 +5,7 @@ export default function manifest(): MetadataRoute.Manifest {
     name: "Uniformity | BU Polangui Campus Marketplace",
     short_name: "Uniformity",
     description:
-      "Buy and sell pre-loved uniforms, department shirts, and course equipment within Bicol University Polangui. Meet on campus, pay in cash.",
+      "Buy and sell pre-loved uniforms, department shirts, and academic supplies within Bicol University Polangui. Meet on campus, pay in cash.",
     id: "/",
     start_url: "/browse",
     scope: "/",

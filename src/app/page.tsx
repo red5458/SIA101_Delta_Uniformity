@@ -100,13 +100,13 @@ export default async function LandingPage() {
             <h1 className="mt-4 font-display text-4xl font-bold leading-[1.08] text-ink sm:text-5xl lg:text-6xl">
               Pass it forward.
               <br />
-              <span className="text-brand-700">Uniforms, shirts, and gear</span>
+              <span className="text-brand-700">Uniforms, shirts, and supplies</span>
               <br />
               for the next batch.
             </h1>
             <p className="mt-5 max-w-xl text-base text-muted sm:text-lg">
               Uniformity is a campus-only marketplace where upper-year students sell
-              pre-loved uniforms, department shirts, and course equipment to lower-year
+              pre-loved uniforms, department shirts, and academic supplies to lower-year
               students. Meet on campus. Pay in cash. No cart, no checkout.
             </p>
             <div className="mt-7 flex flex-wrap gap-3">

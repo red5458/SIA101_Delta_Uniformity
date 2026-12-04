@@ -3,7 +3,7 @@ import { DEPARTMENTS } from "../auth/auth.schema";
 
 export const CONDITIONS = ["Like New", "Good", "Fair"] as const;
 export const SIZES = ["S", "M", "L", "XL", "N/A"] as const;
-export const ITEM_TYPES = ["Uniform", "Equipment"] as const;
+export const ITEM_TYPES = ["Uniform", "Academic Supplies"] as const;
 
 export const MAX_PHOTOS = 6;
 

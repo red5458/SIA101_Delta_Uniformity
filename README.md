@@ -1,7 +1,7 @@
 # Uniformity
 
 A campus-only marketplace for **Bicol University Polangui** students. Upper-year
-students pass down pre-loved uniforms, department shirts, and course equipment to
+students pass down pre-loved uniforms, department shirts, and academic supplies to
 lower-year students.
 
 There is **no cart, no checkout, and no shipping**. Buyers save items to a
@@ -321,7 +321,7 @@ still the local placeholder.
 | Table            | Purpose                                                              |
 | ---------------- | -------------------------------------------------------------------- |
 | `users`          | Student profile and credentials (bcrypt hash, flags, contacts)        |
-| `categories`     | Seeded taxonomy (uniform, PE, department shirt, equipment, etc.)      |
+| `categories`     | Seeded taxonomy (uniform, PE, department shirt, academic supplies)    |
 | `listings`       | Item for sale, seller, category, price, condition, size, status       |
 | `listing_photos` | Ordered photos with CDN URL and storage key                           |
 | `wishlists`      | Per-user saved listings, unique on `(user_id, listing_id)`            |

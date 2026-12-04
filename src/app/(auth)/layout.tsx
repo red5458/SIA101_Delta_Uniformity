@@ -16,7 +16,7 @@ export default function AuthLayout({ children }: { children: React.ReactNode }) 
             Your campus marketplace, built for BU Polangui.
           </h1>
           <p className="mt-4 text-brand-100">
-            Pass down uniforms, department shirts, and course equipment to the next
+            Pass down uniforms, department shirts, and academic supplies to the next
             batch. Meet on campus, pay in cash, no cart required.
           </p>
 

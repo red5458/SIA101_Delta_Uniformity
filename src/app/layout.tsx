@@ -19,7 +19,7 @@ const poppins = Poppins({
 export const metadata: Metadata = {
   title: "Uniformity | BU Polangui Campus Marketplace",
   description:
-    "Buy and sell pre-loved uniforms, department shirts, and course equipment within Bicol University Polangui. Meet on campus, pay in cash.",
+    "Buy and sell pre-loved uniforms, department shirts, and academic supplies within Bicol University Polangui. Meet on campus, pay in cash.",
   applicationName: "Uniformity",
   manifest: "/manifest.webmanifest",
   appleWebApp: {
